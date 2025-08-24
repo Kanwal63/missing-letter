@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, user-scalable=no">
+    <title>Missing Letter Challenge</title>
+    <link href="https://fonts.googleapis.com/css2?family=Press+Start+2P&family=Poppins:wght@400;600&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div id="game-world">
+        <!-- Parallax Background -->
+        <div id="stars1"></div>
+        <div id="stars2"></div>
+        
+        <div class="container">
+            <div class="header">
+                <h1>Missing Letter Challenge</h1>
+                <div class="stats">
+                    <span>LEVEL: <span id="level">1</span></span>
+                    <span>SCORE: <span id="score">0</span></span>
+                </div>
+            </div>
+            
+            <div class="game-area">
+                <div id="word-counter">Word: 1 / 25</div>
+                <div id="word-display" class="word-display"></div>
+                <p id="feedback"></p>
+                <div id="options-container" class="options-container"></div>
+                <button id="next-word-btn" class="hidden">Next Word</button>
+            </div>
+        </div>
+
+        <!-- Popups -->
+        <div id="level-complete" class="popup hidden">
+            <h2>🏆 LEVEL COMPLETE! 🏆</h2>
+            <button id="next-level-btn">NEXT LEVEL</button>
+        </div>
+        <div id="win-screen" class="popup hidden">
+            <h2>🎉 YOU ARE A WORD MASTER! 🎉</h2>
+            <button id="play-again-btn">PLAY AGAIN</button>
+        </div>
+    </div>
+    <script src="script.js"></script>
+</body>
+</html>
